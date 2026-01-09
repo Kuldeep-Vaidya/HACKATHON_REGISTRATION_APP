@@ -1,0 +1,60 @@
+<div class="parent">
+<div class="container animate__animated animate__fadeInUp">
+  <div class="row justify-content-center">
+    <div class="col-md-7 col-lg-6">
+      <div class="card submission-card">
+
+        <!-- Header -->
+        <div class="card-header text-center">
+          <h4 class="mb-1">🚀 Project Submission</h4>
+          <small>Competition: Hackathon 2026</small>
+        </div>
+
+        <!-- Body -->
+        <div class="card-body p-4">
+          <form [formGroup]="submissionForm">
+
+            <!-- Project Title -->
+            <div class="mb-3">
+              <label class="form-label">Project Title</label>
+              <div class="input-group">
+                <span class="input-group-text"><i class="bi bi-lightbulb"></i></span>
+                <input type="text"formControlName="projectTitle" class="form-control" placeholder="Enter project title">
+              </div>
+            </div>
+
+            <!-- Description -->
+            <div class="mb-3">
+              <label class="form-label">Description</label>
+              <textarea class="form-control" formControlName="description" rows="4" placeholder="Explain your project"></textarea>
+            </div>
+
+            <!-- GitHub Link -->
+            <div class="mb-3">
+              <label class="form-label">GitHub Repository</label>
+              <div class="input-group">
+                <span class="input-group-text"><i class="bi bi-github"></i></span>
+                <input type="url" formControlName="githubLink" class="form-control" placeholder="https://github.com/username/repo">
+                @if (submissionForm.controls['githubLink'].touched || submissionForm.controls['githubLink'].dirty) {
+                <div class="text-danger">
+                  @if (submissionForm.controls['githubLink'].errors?.['required']) {
+                  <span>*</span>
+                  }
+                </div>
+              }
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <button class="btn btn-submit w-100 animate__animated animate__pulse animate__infinite" (click)="onSubmit()">
+              📤 Submit Project
+            </button>
+          </form>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+

@@ -1,0 +1,52 @@
+ .parent {
+      background:linear-gradient(90deg, #6a11cb, #2575fc);
+    }
+
+    .container{
+      margin-top: 40px;
+    }
+
+    .row{
+      margin-top: 50px;
+    }
+
+    .stat-card {
+      border-radius: 16px;
+      padding: 25px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.4s ease;
+      cursor: pointer;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .stat-icon {
+      font-size: 40px;
+      opacity: 0.85;
+    }
+
+    .stat-title {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    .stat-value {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    /* Gradient Themes */
+    .bg-users { background: linear-gradient(135deg, #667eea, #764ba2); }
+    .bg-total { background: linear-gradient(135deg, #43cea2, #185a9d); }
+    .bg-ongoing { background: linear-gradient(135deg, #ff9a9e, #fad0c4); }
+    .bg-completed { background: linear-gradient(135deg, #11998e, #38ef7d); }
+    .bg-upcoming { background: linear-gradient(135deg, #f7971e, #ffd200); }
+    .bg-submission { background: linear-gradient(135deg, #fc466b, #3f5efb); }
+    .bg-approved { background: linear-gradient(135deg, #56ab2f, #a8e063); }
+    .bg-rejected { background: linear-gradient(135deg, #cb2d3e, #ef473a); }
+    .bg-winners { background: linear-gradient(135deg, #654ea3, #eaafc8); }

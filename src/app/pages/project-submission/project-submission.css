@@ -1,0 +1,83 @@
+.parent {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      padding: 40px;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .container{
+      margin-top: 30px;
+    }
+
+    .table-container {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      padding: 25px;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    .table thead {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+    }
+
+    .table th {
+      text-transform: uppercase;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      border: none;
+    }
+
+    .table td {
+      vertical-align: middle;
+      border-top: 1px solid #f1f1f1;
+    }
+
+    .table-hover tbody tr {
+      transition: all 0.3s ease;
+    }
+
+    .table-hover tbody tr:hover {
+      background-color: #f5f7ff;
+      transform: scale(1.01);
+    }
+
+    .badge-winner {
+      background: linear-gradient(45deg, #ffb347, #ffcc33);
+      color: #000;
+      box-shadow: 0 0 12px rgba(255, 193, 7, 0.8);
+    }
+
+    .rank-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #2575fc, #6a11cb);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: auto;
+    }
+
+    a.github-link {
+      color: #2575fc;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    a.github-link:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }

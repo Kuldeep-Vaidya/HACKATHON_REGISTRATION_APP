@@ -1,0 +1,121 @@
+<!-- ================= NAVBAR ================= -->
+<!-- <nav class="navbar navbar-expand-lg fixed-top navbar-dark glass-nav">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="fa fa-code"></i> HackathonHub
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#workflow">Competition</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item">
+          <a class="btn btn-gradient ms-2" href="#">Get Started</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav> -->
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero-section">
+  <div class="container text-center">
+    <h1 class="hero-title">
+      Organize Hackathons.<br>
+      <span>Manage Projects. Declare Winners.</span>
+    </h1>
+    <p class="hero-subtitle">
+      A complete platform for Colleges & Companies to manage Hackathons and Project Competitions effortlessly.
+    </p>
+
+    <div class="mt-4">
+      <a routerLink="/register" class="btn btn-lg btn-gradient me-3">
+        <i class="fa fa-user-plus"></i> Register Now
+      </a>
+      <!-- <a href="#" class="btn btn-lg btn-outline-light">
+        <i class="fa fa-dashboard"></i> Admin Dashboard
+      </a> -->
+    </div>
+  </div>
+
+  <div class="floating-icons">
+    <i class="fa fa-code"></i>
+    <i class="fa fa-trophy"></i>
+    <i class="fa fa-users"></i>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Powerful Features</h2>
+    <div class="row g-4 mt-4">
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <i class="fa fa-user-plus"></i>
+          <h5>Participant Registration</h5>
+          <p>Students & professionals can easily register for hackathons or competitions.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <i class="fa fa-building"></i>
+          <h5>Organizer Dashboard</h5>
+          <p>Colleges & companies can manage registrations, teams & projects.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <i class="fa fa-trophy"></i>
+          <h5>Winner Declaration</h5>
+          <p>Declare winners, rank projects & publish results with ease.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKFLOW ================= -->
+<section id="workflow" class="workflow-section">
+  <div class="container">
+    <h2 class="section-title text-white">Upcoming Competitions</h2>
+
+    <div class="row mt-5 text-center">
+      @for (item of $eventList |async ; track $index) {
+      @if(item.status == "Upcoming"){
+      <div class="col-md-3 step">
+        <i class="fa fa-pencil"></i>
+        <h6>{{item.title}}</h6>
+        <p>{{item.description}}</p>
+        <a routerLink="/projectSubmit/{{item.competitionId}}" class="btn btn-outline-primary btn-sm">Register</a>
+      </div>
+    }
+    }
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-5">
+  <div class="container text-center">
+    <h2 class="section-title">Ready to Launch Your Hackathon?</h2>
+    <p class="mb-4">Start organizing competitions smarter and faster.</p>
+    <a href="#" class="btn btn-lg btn-gradient">
+      <i class="fa fa-rocket"></i> Launch Now
+    </a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<!-- <footer>
+  <p>© 2026 HackathonHub | Built with ❤️ using Angular & Bootstrap</p>
+</footer> -->
+
+

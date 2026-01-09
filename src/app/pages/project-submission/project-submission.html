@@ -1,0 +1,53 @@
+<div class="parent">
+<div class="container">
+  <h3 class="mb-4 fw-bold text-white">
+    <i class="bi bi-kanban"></i> Project Submissions
+  </h3>
+
+  <div class="table-container">
+    <table class="table table-hover text-center align-middle">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Project Title</th>
+          <th>Participant</th>
+          <th>Email</th>
+          <th>Status</th>
+          <th>Rank</th>
+          <th>GitHub</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of submissionList; track $index) {
+        <tr>
+          <td>{{$index}}</td>
+          <td class="fw-semibold">{{item.projectTitle}}</td>
+          <td>{{item.fullName}}</td>
+          <td>{{item.email}}</td>
+          <td>
+            <span class="badge badge-winner px-3 py-2">
+              <i class="bi bi-trophy-fill"></i>{{item.status}}
+            </span>
+          </td>
+          <td>
+            <div class="rank-circle">{{item.rank}}</div>
+          </td>
+          <td>
+            <a class="github-link" [href]="item.githubLink" target="_blank">
+              <i class="bi bi-github"></i> View Repo
+            </a>
+          </td>
+          <td>
+            <button class="btn btn-sm btn-outline-warning me-2" (click)="onApprove(item.submissionId)">Approve</button>
+            <button class="btn btn-sm btn-outline-danger me-2" (click)="onReject(item.submissionId)">Reject</button>
+            <button class="btn btn-sm btn-outline-primary me-2"  (click)="makeWinner(item.submissionId)">Make Winner</button>
+          </td>
+        </tr>
+    }
+      </tbody>
+    </table>
+  </div>
+</div>
+</div>
+

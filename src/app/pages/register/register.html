@@ -1,0 +1,93 @@
+<div class="parent">
+<div class="auth-card">
+    <!-- REGISTER FORM -->
+    <form id="registerForm" [class]="isLoginFormVisible() ?'hidden':''">
+        <h3><i class="fa-solid fa-user-plus"></i> Register</h3>
+
+        <div class="mb-2">
+            <input type="text" [(ngModel)]="registerObj.fullName" name="fullName" #fullName="ngModel" class="form-control" placeholder="Full name" required>
+            @if (fullName.touched || fullName.dirty) {
+            <div class="text-danger">
+            @if (fullName.errors?.['required']) {
+              <span>*</span>
+              <span>Name is required</span>
+            }
+        </div>
+    }
+        </div>
+
+        <div class="mb-2">
+            <input type="email" [(ngModel)]="registerObj.email" #email="ngModel" name="email" class="form-control" placeholder="Email" required>
+            @if (email.touched || email.dirty) {
+            <div class="text-danger">
+            @if (email.errors?.['required']) {
+                <span>*</span>
+                <span>Email is required</span>
+            }
+            </div>
+        }
+        </div>
+
+        <div class="mb-2">
+            <input type="password" [(ngModel)]="registerObj.password" id="password" #password="ngModel" minlength="4" name="password" class="form-control" placeholder="Password" required>
+            @if (password.touched || password.dirty) {
+           <div class="text-danger">
+            @if (password.errors?.['required']) {
+            <span>*</span>
+            <span>Password is required</span>
+            }@else if (password.errors?.['minlength']) {
+            <span>min 4 char needed</span>
+            }
+           </div>
+        }
+        </div>
+
+        <div class="mb-2">
+            <input type="text" [(ngModel)]="registerObj.collegeName" #collegeName="ngModel" name="collegeName" class="form-control" placeholder="College Name" required>
+            @if (collegeName.touched || collegeName.dirty) {
+           <div class="text-danger">
+            @if (collegeName.errors?.['required']) {
+            <span>*</span>
+            <span>CollegeName is required</span>
+            }
+           </div>
+        }
+        </div>
+
+        <div class="mb-3">
+            <select class="form-control" [(ngModel)]="registerObj.role" name="role" required>
+                <option value="">Select Role</option>
+                <option>Participant</option>
+                <option>Admin</option>
+                <option>Faculty</option>
+            </select>
+        </div>
+
+        <button class="btn btn-custom w-100" (click)="onRegister()">Register</button>
+
+        <div class="toggle-text">
+            Already have an account? <span (click)="toggleForm()">Login</span>
+        </div>
+    </form>
+   <!-- LOGIN FORM -->
+    <form id="loginForm" [class]="isLoginFormVisible() ?'':'hidden'">
+        <h3><i class="fa-solid fa-right-to-bracket"></i> Login</h3>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input type="email" [(ngModel)]="loginObj.email" name="email" class="form-control" placeholder="Enter email" required>
+        </div>
+
+        <div class="mb-3">
+            <label>Password</label>
+            <input type="password" [(ngModel)]="loginObj.password" minlength="5" name="password" class="form-control" placeholder="Enter password" required>
+
+        </div>
+
+        <button class="btn btn-custom w-100" (click)="onLogin()">Login</button>
+
+        <div class="toggle-text">
+            Don't have an account? <span (click)="toggleForm()">Register</span>
+        </div>
+    </form>
+</div>

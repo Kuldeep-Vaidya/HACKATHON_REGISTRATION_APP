@@ -1,0 +1,137 @@
+.parent {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f172a;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Glass Navbar */
+.glass-nav {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc, #00d4ff);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-title span {
+  color: #00ffcc;
+}
+
+.hero-subtitle {
+  max-width: 650px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+}
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff00cc, #3333ff);
+  color: #fff;
+  border: none;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+/* Floating Icons Animation */
+.floating-icons i {
+  position: absolute;
+  font-size: 3rem;
+  opacity: 0.2;
+  animation: float 6s infinite ease-in-out;
+}
+
+.floating-icons i:nth-child(1) {
+  top: 20%;
+  left: 10%;
+}
+.floating-icons i:nth-child(2) {
+  bottom: 20%;
+  right: 15%;
+  animation-delay: 2s;
+}
+.floating-icons i:nth-child(3) {
+  top: 30%;
+  right: 30%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Sections */
+.section-title {
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: #111827;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+  color: white;
+  background: linear-gradient(135deg, #6a11cb, #2575fc, #00d4ff);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+
+.feature-card i {
+  font-size: 2.5rem;
+  color: #00ffcc;
+  margin-bottom: 15px;    
+}
+
+/* Workflow */
+.workflow-section {
+  background: linear-gradient(135deg, #6a11cb, #2575fc, #00d4ff);
+  padding: 80px 0;
+}
+
+.col-md-3{
+  margin-top: 10px;
+}
+
+.step i {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.step p{
+    color: white;
+}
+
+.step h6{
+    color: white;
+}
+
+/* Footer */
+footer {
+  background: #020617;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: white;
+}
