@@ -48,9 +48,12 @@ onReject(submissionId:number){
 }
 
 makeWinner(submissionId:number){
+  debugger;
   this.masterService.winnerProjects(submissionId).subscribe((res) =>{
+    debugger;
     this.getAllSubmissions();
   },error =>{
+    debugger;
     this.getAllSubmissions();
   })
 }
